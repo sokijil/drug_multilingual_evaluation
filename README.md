@@ -21,3 +21,11 @@
 - 含まれるのは薬品名・機械翻訳文・誤訳カテゴリのみで、患者情報は含みません。
 - `research/scripts/08_export_eval_items.py` が `items.json`（360項目）を生成しています。項目セット・IDはExcel版の評価シート（`05_build_eval_sheet.py`）と完全に同一です。
 - 2026-09-04に10薬品180項目→20薬品360項目へ拡張しました。先頭の E001〜E180 は拡張前と完全に同一（薬品・順序・ID）なので、拡張前に記入済みの回答はそのまま有効です。追加分は E181〜E360。
+
+## 追加評価（2026年12月）
+
+- URL: https://sokijil.github.io/drug_multilingual_evaluation/followup/
+- 抄録提出後に改善した訳を、同じ360項目・同じ設問で評価者A・Bが評価し直すためのフォームです（締切 2026-12-31）。
+- 項目は順番を混ぜ、新しい番号（N001〜N360）を振っています。回答の保存先は上の旧フォームと別なので、混ざりません。
+- 書き出したファイル（`追加評価回答_A.csv` / `_B.csv`）を依頼者に送ってください。
+- 項目は `research/scripts/23_build_followup_items.py`、集計は `research/scripts/24_analyze_followup.py` で行います。
